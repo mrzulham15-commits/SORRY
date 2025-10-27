@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minta Maaf ke Kamu 🥺💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Musik otomatis (dimainkan saat tombol diklik) -->
+  <audio id="bgm" loop>
+    <source src="Yovie & Nuno - Manusia Biasa (Official Lyric Video).mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Step 1: Input nama panggilan -->
+  <div class="card" id="nameCard">
+    <h1>HAI MANISSSSS 💕</h1>
+    <p>Boleh aku tau nama panggilan manis kamu? 🥰</p>
+    <input type="text" id="nickname" placeholder="contoh: ayang, beb, panggilan khusus..." />
+    <button id="submitName">Lanjut 💌</button>
+  </div>
+
+  <!-- Step 2: Pesan minta maaf -->
+  <div class="card" id="apologyCard" style="display: none;">
+    <h1>KIPLIIIII MINTA MAAFFF YAAAA 🥺💖</h1>
+    <p id="apologyText">KIPLIIIII beneran gak bermaksud bikin kamu kesel.</p>
+    <div class="btn-group">
+      <button id="yesBtn">Maafin 💖</button>
+      <button id="noBtn">Enggak 😠</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Made by
+    <a href="https://www.tiktok.com/@____k4fi?_t=ZS-90tfer0KJdM&_r=1" target="_blank" rel="noopener">
+      TikTok: @Haamzky
+    </a>
+    💖
+  </div>
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2 id="popupTitle"></h2>
+      <p id="popupMsg"></p>
+      <div class="hearts" id="hearts"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
